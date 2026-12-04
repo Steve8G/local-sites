@@ -143,7 +143,7 @@ footer p{margin:0}
   .hero{min-height:86vh}
   .hero-actions .btn{width:100%;text-align:center}
   .nav{gap:10px}
-  .call{padding:10px 13px;font-size:.74rem}
+  .call{padding:12px 13px;font-size:.74rem;min-height:44px;display:inline-flex;align-items:center}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
