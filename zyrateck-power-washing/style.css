@@ -227,7 +227,7 @@ footer{
 @media(max-width:760px){
   .nav{position:absolute;padding:18px var(--pad)}
   .nav nav{display:none}
-  .nav .call{padding:10px 16px;font-size:14px}
+  .nav .call{padding:12px 18px;font-size:14px;min-height:44px;display:inline-flex;align-items:center}
   .hero{min-height:min(88svh,700px)}
   .hero h1{font-size:clamp(38px,10.5vw,58px)}
   .cards{grid-template-columns:1fr}
